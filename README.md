@@ -1,16 +1,15 @@
-### Hi there, I'm César 👋
+### Hi, I'm César 👋
 
-I am a Site Reliability Engineer and enthusiast of building cloud solutions using infrastructure as code and DevOps methodology.
+**Platform Engineer / SRE · Madrid.** I keep infrastructure boring on purpose: it scales predictably, fails safely, costs what it should, and stays out of the product team's way.
 
-## I like
+10+ years across **AWS, Terraform and DevOps**. The part I actually enjoy is the thinking behind it: untangling legacy, finding the cheaper-and-simpler version of an over-engineered design, and turning "it works" into "it works at 3 a.m. without paging anyone."
 
-- AWS and GCP
-- Learning new technologies
+Lately, going AI-native: tooling built around MCP and OTEL, and multi-agent workflows in the daily loop.
 
-### Connect with me
+**Currently** at [Prowler](https://prowler.com), building **[Kiban Studio](https://github.com/kibanstudio)** on the side.
 
-[<img align="left" alt="cesararroba.com" width="22" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="cesararroba | LinkedIn" width="22" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+Previously: Ryanair · Cobee · Smart Protection · DXC · Prisa · BeHumans.
 
-[website]: https://www.cesararroba.com
-[linkedin]: https://linkedin.com/in/cesar-arroba-vico
+---
+
+💼 [LinkedIn](https://www.linkedin.com/in/cesar-arroba-vico/) &nbsp;·&nbsp; ✉️ cesar.arrvic@gmail.com
