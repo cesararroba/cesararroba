@@ -10,7 +10,7 @@
 
 **Recently**, at [Prowler](https://prowler.com): multi-account AWS in Terraform with a second production region for US data residency, observability from scratch, ~25% off the AWS run-rate, the platform side of SOC 2 Type II and ISO 27001, no long-lived cloud credentials in any pipeline.
 
-**Toolbox:** AWS · Terraform · Kubernetes/EKS · GitHub Actions (OIDC) · Prometheus · Grafana · Datadog · Docker · PostgreSQL · Python
+**Toolbox:** AWS · Terraform · ECS/EKS · GitHub Actions (OIDC) · Prometheus · Grafana · Datadog · Docker · PostgreSQL · Python
 
 Previously: Tymit · Cobee · Smart Protection · Ryanair.
 
