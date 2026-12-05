@@ -18,6 +18,8 @@ Platform and cloud engineering · Madrid · remote · [cesararroba.dev](https://
 
 **Problems I have solved:** Willbe (AWS from zero, in Terraform) · Prowler (cost, compliance, self-hosted and air-gapped releases) · Smart Protection (legacy to managed services) · Cobee (Kubernetes and GitOps). Also: Tymit, Ryanair, DAZN, Hotelbeds, Prisa.
 
+Also building: tools for platform teams at [Kibanya](https://github.com/kibanyadev).
+
 **Toolbox:** AWS · Terraform · ECS/Fargate · Kubernetes/EKS · GitHub Actions · Prometheus · Grafana · Datadog · Aurora/PostgreSQL · Docker · Python
 
 ---
