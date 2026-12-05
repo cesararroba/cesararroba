@@ -1,23 +1,19 @@
 ### Hi, I'm César 👋
 
-**Platform and reliability engineer · Madrid.** 10+ years running AWS infrastructure for product companies. I keep platforms boring on purpose: reproducible, documented, cheap to run and quiet at 3 a.m.
+**Platform and cloud engineer · Madrid · remote.** I build and run the AWS platform your product runs on, for teams with no one on infrastructure full time. Cheaper to run, ready for audits, quiet at night.
 
-**Lately**, at [Prowler](https://prowler.com) I owned the cloud platform of a security SaaS end to end:
+**What I do** → [cesararroba.dev](https://cesararroba.dev)
+- Cost and security review: a ranked list and a 30-60-90 day plan
+- Platform foundation: accounts, networking, identity, IaC, CI/CD, observability, tested backups
+- Audit-ready platform: the technical controls behind SOC 2 and ISO 27001
+- Monthly support: a block of hours with someone who already knows your setup
 
-- A multi-account AWS estate described entirely in Terraform, including a second production region for US data residency
-- An observability stack built from scratch (Prometheus, Grafana, Alloy on ECS) and the production on-call behind it
-- ~25% off the AWS run-rate while the platform kept growing
-- The platform side of SOC 2 Type II and ISO 27001
-- No long-lived cloud credentials in any pipeline, and the GitHub organisation itself managed as code
+**Recently**, at [Prowler](https://prowler.com): multi-account AWS in Terraform with a second production region for US data residency, observability from scratch, ~25% off the AWS run-rate, the platform side of SOC 2 Type II and ISO 27001, no long-lived cloud credentials in any pipeline.
 
-I take responsibility for outcomes, not tickets.
-
-**Toolbox:** AWS (Organizations, Identity Center, ECS/Fargate, Aurora) · Terraform / Terragrunt · Kubernetes/EKS · GitHub Actions (OIDC) · Prometheus · Grafana · Datadog · Docker · PostgreSQL · Python · Bash
-
-**AI in engineering:** MCP servers in production, and a multi-agent setup for my own infrastructure work, tiered by model cost and measured on token spend.
+**Toolbox:** AWS · Terraform · Kubernetes/EKS · GitHub Actions (OIDC) · Prometheus · Grafana · Datadog · Docker · PostgreSQL · Python
 
 Previously: Tymit · Cobee · Smart Protection · Ryanair.
 
 ---
 
-💼 [LinkedIn](https://www.linkedin.com/in/cesar-arroba-vico/) &nbsp;·&nbsp; ✉️ cesar.arrvic@gmail.com
+✉️ [cesar@cesararroba.dev](mailto:cesar@cesararroba.dev) · 🌐 [cesararroba.dev](https://cesararroba.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/cesar-arroba-vico/)
