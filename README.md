@@ -5,7 +5,7 @@
 Platform and cloud engineering · Madrid · remote · [cesararroba.dev](https://cesararroba.dev)
 
 **How an engagement runs**
-1. **Cost and security review:** what drives your bill, who can access what, whether backups restore. A ranked list and a 30-60-90 day plan.
+1. **Cost and security review:** what drives your bill, who can access what, whether backups restore. A Prowler scan (AWS, Azure, Google Cloud, Kubernetes) triaged by hand into a ranked list and a 30-60-90 day plan.
 2. **Platform foundation:** accounts, networking, identity, IaC, CI/CD, observability and tested backups.
 3. **Audit-ready platform:** the technical controls behind SOC 2 and ISO 27001, with the evidence your auditor asks for.
 4. **Monthly support:** a monthly block of hours with someone who already knows your setup. No on-call, by arrangement.
